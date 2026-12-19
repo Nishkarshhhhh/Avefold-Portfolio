@@ -84,14 +84,8 @@ The site uses standard HTML, CSS Grid/Flexbox, and modern JavaScript/browser API
 
 ## Screenshots
 
-No screenshot files are currently included in the repository. Add desktop and mobile captures here when they are available.
+<img width="1134" height="658" alt="Screenshot 2026-12-19 171125" src="https://github.com/user-attachments/assets/1c493bfd-a483-464f-8c7a-bf4588c8f99f" />
 
-## Future improvements
-
-- Add optimized desktop and mobile screenshots.
-- Add verified source repository links for featured projects when available.
-- Add automated accessibility and cross-browser checks.
-- Consider extracting the embedded styles and scripts if the site grows beyond a small static portfolio.
 
 ## Author information
 
