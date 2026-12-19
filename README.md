@@ -84,6 +84,12 @@ The site uses standard HTML, CSS Grid/Flexbox, and modern JavaScript/browser API
 
 ## Screenshots
 
+<img width="1250" height="688" alt="Screenshot 2026-12-19 171056" src="https://github.com/user-attachments/assets/8a096a53-bd85-4945-b19b-97703db10283" />
+
+<img width="1197" height="666" alt="Screenshot 2026-12-19 171108" src="https://github.com/user-attachments/assets/c54bdd1b-a1c6-49a4-a613-bd1c28899902" />
+
+<img width="1195" height="681" alt="Screenshot 2026-12-19 171117" src="https://github.com/user-attachments/assets/9c34ce12-e7f5-4996-bd2d-f5ecdfc1bddf" />
+
 <img width="1134" height="658" alt="Screenshot 2026-12-19 171125" src="https://github.com/user-attachments/assets/1c493bfd-a483-464f-8c7a-bf4588c8f99f" />
 
 
