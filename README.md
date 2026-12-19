@@ -33,23 +33,13 @@ Created for the **AveFold Software Engineer Practical Assignment**.
 
 No framework, package manager, build step, or third-party runtime dependency is required.
 
-## Technical skills showcased
-
-The Expertise section groups the listed skills as follows:
-
-- **Programming:** C++, Python, JavaScript, SQL
-- **Frontend:** HTML, CSS, React.js, Next.js, TypeScript
-- **Backend:** Node.js, Express.js, REST APIs
-- **Databases and tools:** PostgreSQL, MongoDB, Redis, Docker, Git, Figma
-- **AI and machine learning:** Machine Learning, Natural Language Processing, AI/ML fundamentals
-
 ## Featured projects
 
 - **Distributed Job Scheduler** - scheduling and queue-processing project. Technologies: TypeScript, Node.js, Express, BullMQ, Redis, PostgreSQL, Docker.
 - **Fake News Detection** - news classification project using logistic regression and natural language processing. The project card reports approximately **98.6% accuracy**. Technologies: Python, Machine Learning, Logistic Regression, NLP.
 - **Minimal LLM Gateway** - API gateway project combining routing, relational storage, caching, and container tooling. Technologies: Node.js, TypeScript, Express, PostgreSQL, Redis, Docker.
 
-Project cards currently describe the projects and their technology stacks; repository URLs are not included.
+Project cards currently describe the projects and their technology stacks;
 
 ## Project structure
 
